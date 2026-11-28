@@ -1,9 +1,9 @@
 {
   "producto": "SoftGala Centinela",
   "conector": {
-    "version": "0.8.0",
+    "version": "0.8.1",
     "fecha": "2026-11-28",
-    "notas": "NUEVO: productos del turno en tiempo real en el portal (sin esperar el cierre del turno). Incluye el nuevo diseño del conector y la configuración protegida. Actualiza en cuanto puedas.",
+    "notas": "NUEVO: productos del turno en tiempo real con mesa, mesero y forma de pago (sin esperar el cierre del turno). Incluye el nuevo diseño del conector y la configuración protegida. Actualiza en cuanto puedas.",
     "descarga": "https://raw.githubusercontent.com/xavisystem4-lab/softgala-centinela-releases/main/conector/SoftGala-Centinela-Conector.exe",
     "importante": true
   },
